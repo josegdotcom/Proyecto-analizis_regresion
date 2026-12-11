@@ -1,4 +1,4 @@
-# Proyecto de análisis de regresión · Grupo Viva Cristo Rey.
+# Proyecto de análisis de regresión · Grupo Viva Cristo Rey
 
 ## Integrantes
 
