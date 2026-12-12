@@ -63,8 +63,6 @@ Se **trabajara las variables 1 y 2** haciendo un doble análisis.
 9. **workingday:** si el día no es fin de semana ni feriado es 1, de lo contrario es 0.
 10. **weathersit:** Clara, pocas nubes, parcialmente nubladas, parcialmente nubladas.
 11. **temp:** Temperatura normalizada en Celsius. Los valores se derivan a través de $\frac{t-t_{min}}{t_{max}-t_{min}}$, donde $t_{min}=-8$ y $t_{max}=+39$ (sólo en escala horaria).
-
 12. **atemp:** Temperatura normalizada de sensación en Celsius. Los valores se derivan a través de $\frac{t-t_{min}}{t_{max}-t_{min}}$, donde $t_{min}=-16$ y $t_{max}=+50$ (sólo en escala horaria).
-
 13. **hum:** Humedad normalizada. Los valores se dividen en 100 (max).
 14. **windspeed:** Velocidad normalizada del viento. Los valores se dividen en 67 (max).
